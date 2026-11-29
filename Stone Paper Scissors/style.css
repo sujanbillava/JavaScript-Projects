@@ -1,0 +1,94 @@
+*{
+    margin:0;
+    padding:0;
+}
+body{
+    background-color: #cad2c5;
+}
+h1{
+    font-size: 2rem;
+    color:white;
+    text-align: center;
+    background-color: #2f3e46;
+    height:5rem;
+    line-height: 5rem;
+}
+
+.choice{
+    height: 165px;
+    width:165px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.choice:hover{
+    cursor: pointer;
+    background-color: black;
+}
+img{
+    height:150px;
+    width:150px;
+    object-fit: cover;
+    gap:3rem;
+    border-radius: 50%;
+    
+}
+
+.choices{
+    margin-top:3rem ;
+    gap:3rem;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.scoreboard{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2rem;
+    margin-top: 2rem;
+    gap:4rem;
+}
+
+#com{
+    text-align: center;
+    font-size: 4rem;
+}
+#you{
+    text-align: center;
+    font-size: 4rem;
+}
+
+.result{
+    margin-top: 2rem;
+    text-align: center;
+}
+#mesg{
+    font-size: 2rem;
+    color:white;
+    background-color: #2f3e46;
+    display:inline;
+    padding: 0.75rem;
+    text-align: center;
+    border-radius: 2rem;
+}
+
+.reset{
+    margin-top: 3rem;
+    text-align: center;
+}
+#re:hover{
+    cursor:pointer;
+}
+#re{
+    font-size: 1rem;
+    color:white;
+    background-color: #ff0054;
+    display:inline;
+    padding: 1rem;
+    text-align: center;
+    border-radius: 2rem;
+}

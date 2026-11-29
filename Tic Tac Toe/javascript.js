@@ -17,6 +17,12 @@ let winPattern=[
     [2,4,6]
 ];
 
+const disableBox=()=>{
+    for(let i of box)
+    {
+        i.disabled=true;
+    }
+};
 const enableBox=()=>{
     for(let i of box)
     {
@@ -25,19 +31,9 @@ const enableBox=()=>{
         i.style.color="";
     }
 }
-const resetgame=()=>{
-    turnO=true;
-    count=0;
-    enableBox();
-    mesgcon.classList.add("hide");
-}
 
-const disableBox=()=>{
-    for(let i of box)
-    {
-        i.disabled=true;
-    }
-};
+
+
 const showWinner=(winner)=>{
     mesg.innerText=`Congratulation, the winner is ${winner}`;
     mesg.style.color=(winner==='X')? "red":"";
@@ -70,6 +66,13 @@ const checkWinner=()=>{
     }
     return false;
 };
+
+const resetgame=()=>{
+    turnO=true;
+    count=0;
+    enableBox();
+    mesgcon.classList.add("hide");
+}
 
 box.forEach((box)=>{
     box.addEventListener("click",()=>{
