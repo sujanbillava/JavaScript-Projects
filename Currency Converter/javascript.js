@@ -31,6 +31,9 @@ const updateFlag = (element) => {
     let img = element.parentElement.querySelector("img");
     img.src = newsrc;
 };
+for (let select of exchange) {
+    updateFlag(select);
+}
 
 let updateExchange = async () => {
     let amount = document.querySelector(".amount input");
