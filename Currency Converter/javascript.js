@@ -12,9 +12,9 @@ for (let select of exchange) {
         newOption.innerText = currCode;
         newOption.value = currCode;
 
-        if (select.name === "from" && currCode === "INR") {
+        if (select.name === "from" && currCode === "USD") {
             newOption.selected = "selected";
-        } else if (select.name === "to" && currCode === "USD") {
+        } else if (select.name === "to" && currCode === "INR") {
             newOption.selected = "selected";
         }
         select.append(newOption);
